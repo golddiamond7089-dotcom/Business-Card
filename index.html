@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Café Barishta</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&amp;family=Manrope:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}a:hover{color:#e9bd74}
+a:focus-visible{outline:2px solid #d9a85b;outline-offset:4px}
+.btn:hover{filter:brightness(1.12)}
+.snow{background-image:radial-gradient(circle,rgba(255,255,255,.75) 2px,transparent 3px),radial-gradient(circle,rgba(255,255,255,.45) 1.5px,transparent 2px);background-size:190px 190px,110px 110px;animation:fall 14s linear infinite}
+@keyframes fall{to{background-position:0 190px,0 220px}}
+.row{transition:padding .25s}.row:hover{padding-left:12px!important}
+.steam{animation:steam 4s ease-in-out infinite}
+@keyframes steam{0%,100%{opacity:.25;transform:translateY(8px)}50%{opacity:.7;transform:translateY(-10px)}}
+@keyframes pour{from{transform:rotate(-40deg) scale(.92)}}
+.cup{animation:pour 1.4s cubic-bezier(.2,.8,.2,1)}
+@media (prefers-reduced-motion:reduce){.snow,.cup,.steam{animation:none}.row{transition:none}}
+</style>
+<style>html{scroll-behavior:smooth}</style>
+</head>
+<body>
+<div class="snow" style="background-color:#0f3b2b;color:#fdf8ee;font-family:Manrope,sans-serif;line-height:1.6">
+
+<nav style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;max-width:1160px;margin:0 auto;padding:24px">
+<a href="#top" style="font-family:'Bodoni Moda',serif;font-size:28px">Café Barishta</a>
+<div style="display:flex;flex-wrap:wrap;gap:32px;font-size:15px">
+<a href="#menu" style="padding:10px 0">Menu</a><a href="#craft" style="padding:10px 0">Our craft</a><a href="#visit" style="padding:10px 0">Visit us</a>
+</div>
+</nav>
+<svg viewBox="0 0 1200 50" preserveAspectRatio="xMidYMid slice" aria-hidden="true" style="display:block;width:100%;height:50px"><path d="M0 6Q100 40 200 6T400 6T600 6T800 6T1000 6T1200 6" fill="none" stroke="#d9a85b" stroke-width="2"></path><g fill="#e0384a"><circle cx="100" cy="30" r="8"></circle><circle cx="500" cy="30" r="8"></circle><circle cx="900" cy="30" r="8"></circle></g><g fill="#ffd97a"><circle cx="300" cy="30" r="8"></circle><circle cx="700" cy="30" r="8"></circle><circle cx="1100" cy="30" r="8"></circle></g></svg>
+
+<header id="top" style="display:flex;flex-wrap:wrap;align-items:center;gap:48px;max-width:1160px;margin:0 auto;padding:48px 24px 96px">
+<div style="flex:1 1 420px;display:flex;flex-direction:column;align-items:flex-start;gap:28px">
+<h1 style="margin:0;font-family:'Bodoni Moda',serif;font-weight:400;font-size:clamp(48px,7vw,92px);line-height:1.02">Slow coffee, beautifully poured.</h1>
+<p style="margin:0;max-width:440px;font-size:18px;color:#c4d3cc">Small-batch beans, silky milk and warm bakes, served at a table you won’t want to leave.</p>
+<div style="display:flex;flex-wrap:wrap;gap:14px">
+<a class="btn" href="#menu" style="background:#b3202f;color:#ffffff;font-weight:700;padding:15px 30px;border-radius:40px">See the menu</a>
+<a href="#visit" style="border:1px solid #d9a85b;padding:14px 30px;border-radius:40px">Visit the café</a>
+</div>
+</div>
+<div style="flex:1 1 340px;display:flex;justify-content:center">
+<svg class="cup" viewBox="0 0 500 500" role="img" aria-label="Latte art in a cup, seen from above" style="width:100%;max-width:500px">
+<defs>
+<radialGradient id="sau" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#e8495a"></stop><stop offset=".55" stop-color="#b01c30"></stop><stop offset="1" stop-color="#5e0915"></stop></radialGradient>
+<radialGradient id="por" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ffffff"></stop><stop offset=".7" stop-color="#f1ebe0"></stop><stop offset="1" stop-color="#b9ae9c"></stop></radialGradient>
+<radialGradient id="cof" cx=".45" cy=".42" r=".6"><stop offset="0" stop-color="#d69a5c"></stop><stop offset=".6" stop-color="#a4602b"></stop><stop offset=".86" stop-color="#6b3310"></stop><stop offset="1" stop-color="#3a1803"></stop></radialGradient>
+<filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="12"></feGaussianBlur></filter>
+<filter id="soft"><feGaussianBlur stdDeviation="1.4"></feGaussianBlur></filter>
+</defs>
+<circle cx="262" cy="270" r="218" fill="#000000" opacity=".45" filter="url(#blur)"></circle>
+<circle cx="250" cy="250" r="222" fill="url(#sau)" stroke="#e6c26e" stroke-width="4"></circle>
+<circle cx="250" cy="250" r="184" fill="none" stroke="#4d0610" stroke-opacity=".5" stroke-width="6"></circle>
+<path d="M80 196A180 180 0 0 1 196 80" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="12" stroke-linecap="round" filter="url(#soft)"></path>
+<circle cx="266" cy="268" r="160" fill="#2b0207" opacity=".55" filter="url(#blur)"></circle>
+<path d="M395 250H446" stroke="#e9e2d5" stroke-width="38" stroke-linecap="round"></path>
+<path d="M405 240H444" stroke="#ffffff" stroke-width="8" stroke-linecap="round"></path>
+<circle cx="250" cy="250" r="162" fill="url(#por)"></circle>
+<circle cx="250" cy="250" r="152" fill="none" stroke="#e6c26e" stroke-width="3"></circle>
+<circle cx="250" cy="250" r="140" fill="#cfc3ae"></circle>
+<circle cx="251" cy="253" r="134" fill="url(#cof)"></circle>
+<circle cx="251" cy="253" r="129" fill="none" stroke="#e3ad70" stroke-opacity=".55" stroke-width="4" filter="url(#soft)"></circle>
+<g filter="url(#soft)"><path fill="#fbefd9" stroke="#d7a56b" stroke-width="7" stroke-linejoin="round" paint-order="stroke" d="M250 165q18 32 40 46-10 4-20 2 20 36 46 52-14 6-26 2 20 36 48 52-40 16-74 6l-2 28q-12 8-24 0l-2-28q-34 10-74-6 28-16 48-52-12 4-26-2 26-16 46-52-10 2-20-2 22-14 40-46z"></path><path fill="#ffe2a0" d="M250 136l7 15 16 2-12 11 3 16-14-8-14 8 3-16-12-11 16-2z"></path></g>
+<g fill="#f3d3a4"><circle cx="168" cy="214" r="4"></circle><circle cx="158" cy="232" r="2.5"></circle><circle cx="338" cy="222" r="3"></circle><circle cx="328" cy="204" r="2"></circle></g>
+<path d="M145 215A112 112 0 0 1 222 143" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="14" stroke-linecap="round" filter="url(#soft)"></path>
+<path d="M365 300A124 124 0 0 1 308 362" fill="none" stroke="#ffffff" stroke-opacity=".25" stroke-width="6" stroke-linecap="round"></path>
+<g class="steam" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" opacity=".45" filter="url(#blur)"><path d="M205 210c-45-50 35-80-5-145"></path><path d="M262 190c-40-55 40-90 0-160"></path><path d="M315 215c-35-45 40-75 5-135"></path></g>
+</svg>
+</div>
+</header>
+
+<section id="menu" style="background:#fdf8ee;color:#0f3b2b;border-top:6px solid #d9a85b;border-radius:240px 240px 0 0;padding:104px 24px 96px">
+<div style="max-width:1000px;margin:0 auto">
+<h2 style="margin:0 0 56px;text-align:center;font-family:'Bodoni Moda',serif;font-weight:400;font-size:clamp(40px,5vw,60px)">The house menu</h2>
+<div style="display:flex;flex-wrap:wrap;gap:56px 72px">
+<div style="flex:1 1 320px">
+<h3 style="margin:0 0 8px;font-family:'Bodoni Moda',serif;font-size:30px;font-weight:500">From the bar</h3>
+<div class="row" style="padding:18px 0;border-bottom:1px solid #cfc4aa"><div style="display:flex;justify-content:space-between;gap:12px;font-weight:700;color:#a81d2f"><span>Christmas peppermint mocha</span><span>₹ [price]</span></div><div>Dark chocolate, cool mint and a snowy cream top</div></div>
+<div class="row" style="padding:18px 0;border-bottom:1px solid #cfc4aa"><div style="display:flex;justify-content:space-between;gap:12px;font-weight:700"><span>Barishta signature latte</span><span style="color:#76500f">₹ [price]</span></div><div>Double shot, jaggery caramel, a hint of cardamom</div></div>
+<div class="row" style="padding:18px 0;border-bottom:1px solid #cfc4aa"><div style="display:flex;justify-content:space-between;gap:12px;font-weight:700"><span>Flat white</span><span style="color:#76500f">₹ [price]</span></div><div>Velvet microfoam over a rich ristretto</div></div>
+<div class="row" style="padding:18px 0;border-bottom:1px solid #cfc4aa"><div style="display:flex;justify-content:space-between;gap:12px;font-weight:700"><span>Orange cold brew</span><span style="color:#76500f">₹ [price]</span></div><div>Steeped overnight, finished with fresh zest</div></div>
+</div>
+<div style="flex:1 1 320px">
+<h3 style="margin:0 0 8px;font-family:'Bodoni Moda',serif;font-size:30px;font-weight:500">From the oven</h3>
+<div class="row" style="padding:18px 0;border-bottom:1px solid #cfc4aa"><div style="display:flex;justify-content:space-between;gap:12px;font-weight:700"><span>Butter croissant</span><span style="color:#76500f">₹ [price]</span></div><div>Flaky layers, baked golden</div></div>
+<div class="row" style="padding:18px 0;border-bottom:1px solid #cfc4aa"><div style="display:flex;justify-content:space-between;gap:12px;font-weight:700"><span>Cinnamon knot</span><span style="color:#76500f">₹ [price]</span></div><div>Soft, sticky and served warm</div></div>
+<div class="row" style="padding: 18px 0; border-bottom: 1px solid #cfc4aa; position: relative"><div style="display:flex;justify-content:space-between;gap:12px;font-weight:700"><span>Basque cheesecake</span><span style="color:#76500f">₹ [price]</span></div><div>Burnt top, creamy centre</div></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="craft" style="background:#8f1a2b;padding:88px 24px">
+<div style="max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;gap:48px">
+<h2 style="flex:1 1 100%;margin:0;font-family:'Bodoni Moda',serif;font-weight:400;font-size:clamp(36px,4vw,52px)">Three steps to a good cup</h2>
+<div style="flex:1 1 260px;border-top:1px solid #e9bd74;padding-top:20px"><h3 style="margin:0;font-size:22px">1. Roast</h3><p style="margin:8px 0 0">In small batches, so each bean keeps its character.</p></div>
+<div style="flex:1 1 260px;border-top:1px solid #e9bd74;padding-top:20px"><h3 style="margin:0;font-size:22px">2. Grind</h3><p style="margin:8px 0 0">Only when you order, for the fullest aroma.</p></div>
+<div style="flex:1 1 260px;border-top:1px solid #e9bd74;padding-top:20px"><h3 style="margin:0;font-size:22px">3. Pour</h3><p style="margin:8px 0 0">By hand, with patience and a little art.</p></div>
+</div>
+</section>
+
+<footer id="visit" style="text-align:center;padding:104px 24px 48px;display:flex;flex-direction:column;align-items:center;gap:24px">
+<h2 style="margin:0;font-family:'Bodoni Moda',serif;font-weight:400;font-size:clamp(40px,6vw,72px);line-height:1.1">Your Christmas table is waiting.</h2>
+<p style="margin:0;color:#c4d3cc">[Your street address]<br>Open daily, [opening time] to [closing time]</p>
+<a class="btn" href="tel:" style="background:#d9a85b;color:#0b241e;font-weight:700;padding:15px 34px;border-radius:40px">Call to reserve</a>
+<p style="margin:56px 0 0;font-family:'Bodoni Moda',serif;font-size:22px">Café Barishta</p>
+</footer>
+</div>
+</body>
+</html>
